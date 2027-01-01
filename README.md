@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- 👋 Hi, I’m @boonleongtan, NUS Computer Engineering Y2 looking to gain experience working with code and embedded systems in the real world.
+- 👋 Hi, I’m [@boonleongtan](https://boonleongtan.github.io/), NUS Computer Engineering Y2 looking to gain experience working with code and embedded systems in the real world.
 - 👀 I’m interested in software and hardware integration, including IoT projects involving esp32 and stm32.
 - 🌱 I’m currently learning Verilog and RTOS. I have learnt DSA(C++), ML(Python), Mobile app dev, etc.
 - 💞️ I’m looking for internships involving both software and hardware.
